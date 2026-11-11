@@ -1,0 +1,6 @@
+image,caption
+sample1.jpg,a black dog is running across a green lawn
+sample1.jpg,a dog runs on the grass with a ball
+sample2.jpg,a child in a red jacket is playing in the snow
+sample2.jpg,a kid plays outside in the cold snow
+sample3.jpg,a woman wearing sunglasses is smiling on the beach

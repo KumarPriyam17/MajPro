@@ -1,0 +1,8 @@
+torch
+torchvision
+nltk
+pillow
+pandas
+matplotlib
+tqdm
+streamlit

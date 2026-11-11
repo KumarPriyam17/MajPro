@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Dataset and Heavy Media (do not commit to Git)
+data/Images/
+*.zip
+*.tar.gz
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.pkl
+*.bin
+
+# Temporary & OS files
+.DS_Store
+Thumbs.db
+temp_*.jpg
+temp_*.png
+.vscode/
