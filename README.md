@@ -17,7 +17,7 @@ A deep learning project built with PyTorch, ResNet-50, Bahdanau Attention, and L
 2. **Member 2 (Architecture Lead):** `src/models/`
 3. **Member 3 (Training & MLOps Lead):** `src/train.py`
 4. **Member 4 (Evaluation Lead):** `src/evaluate.py`
-5. **Member 5 (UI & App Lead):** `app/app.py`
+5. **Sarthak (UI & App Lead):** `app/app.py`
 
 ## Quick Start
 1. Open this folder in VS Code:
